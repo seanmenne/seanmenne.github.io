@@ -9,8 +9,24 @@ body.project-page {
   padding: 40px 32px 0;
 }
 
+.back-link {
+  display: inline-block;
+  margin-top: 48px;
+  padding: 10px 0;
+  color: var(--fg);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .project-hero {
-  padding: 12vh 0 8vh;
+  padding: 6vh 0 8vh;
 }
 
 .project-company {
