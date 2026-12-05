@@ -330,17 +330,6 @@ body {
   margin-bottom: 0;
 }
 
-.resume-download {
-  color: var(--fg);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-decoration-thickness: 1px;
-}
-
-.resume-download:hover {
-  text-decoration-thickness: 2px;
-}
-
 .resume-item + .resume-item {
   margin-top: 40px;
 }
