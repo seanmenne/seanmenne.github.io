@@ -284,12 +284,12 @@ body {
   }
 }
 
-/* Home page resume (modeled on the Suhama template's CV rows) */
+/* Home page resume (laid out like the Suhama template's CV rows) */
 .resume {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 8vh 32px 14vh;
-  font-family: 'Crimson Pro', 'Minion Pro', Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   color: var(--fg);
 }
 
@@ -310,9 +310,9 @@ body {
 
 .resume-label {
   margin: 0;
-  font-size: 1.05rem;
-  font-weight: 400;
-  letter-spacing: 0.02em;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
   line-height: 1.8;
 }
 
@@ -336,8 +336,9 @@ body {
 
 .resume-item h3 {
   margin: 0;
-  font-size: 1.4rem;
-  font-weight: 600;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
   line-height: 1.4;
 }
 
@@ -346,8 +347,8 @@ body {
 }
 
 .resume-meta {
-  font-size: 1.05rem;
-  font-style: italic;
+  font-size: 0.95rem;
+  font-weight: 500;
   color: var(--fg-muted);
   margin-top: 2px !important;
 }
@@ -355,7 +356,7 @@ body {
 .resume-item ul {
   margin: 12px 0 0;
   padding-left: 1.1em;
-  font-size: 1.15rem;
+  font-size: 1rem;
   line-height: 1.6;
 }
 
