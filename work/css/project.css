@@ -44,9 +44,10 @@ body.project-page {
 }
 
 .project-body {
-  max-width: 760px;
+  max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 32px 6vh;
+  text-align: left;
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -112,14 +113,15 @@ body.project-page {
   margin: 0;
 }
 
-@media (min-width: 1000px) {
-  /* Let screenshots run wider than the text column */
-  .project-body .productimage img,
-  .project-body .productimage video {
-    width: calc(100% + 240px);
-    max-width: none;
-    margin-left: -120px;
-  }
+/* Text lines up with the page title on the left; screenshots use the full width */
+.project-body h1,
+.project-body h2,
+.project-body h3,
+.project-body p,
+.project-body ul,
+.project-body ol {
+  max-width: 720px;
+  text-align: left;
 }
 
 @media (max-width: 640px) {
