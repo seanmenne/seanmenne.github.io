@@ -331,7 +331,7 @@ body {
 }
 
 .resume-item + .resume-item {
-  margin-top: 40px;
+  margin-top: 28px;
 }
 
 .resume-item h3 {
@@ -351,17 +351,6 @@ body {
   font-weight: 500;
   color: var(--fg-muted);
   margin-top: 2px !important;
-}
-
-.resume-item ul {
-  margin: 12px 0 0;
-  padding-left: 1.1em;
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
-.resume-item li {
-  margin-bottom: 6px;
 }
 
 @media (max-width: 800px) {
