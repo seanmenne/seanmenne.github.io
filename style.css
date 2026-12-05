@@ -60,12 +60,16 @@ body {
   color: var(--fg-muted);
   text-decoration: none;
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 400;
   transition: color 0.15s ease;
 }
 
-.links a:hover {
+.links a:hover,
+.links a:focus-visible {
   color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
 }
 
 .hero {
