@@ -68,10 +68,10 @@ body {
 }
 
 .hero {
-  flex: 1;
   display: flex;
   align-items: center;
-  padding-top: 8vh;
+  min-height: calc(100vh - 140px);
+  padding: 8vh 0;
 }
 
 .hero-copy {
@@ -97,9 +97,9 @@ body {
   text-decoration: underline;
 }
 
-/* Content pages (Resume, Projects) */
+/* Resume and Projects sections (below the hero) */
 .content {
-  padding-top: 7vh;
+  padding-top: 4vh;
   padding-bottom: 8vh;
 }
 
