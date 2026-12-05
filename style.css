@@ -1,5 +1,5 @@
 :root {
-  --bg: #dcdcdc;
+  --bg: #ffffff;
   --fg: #000000;
   --fg-muted: rgba(0, 0, 0, 0.62);
   --surface: #ffffff;
@@ -122,6 +122,7 @@ body {
   background: var(--surface);
   color: #1a1a1a;
   border-radius: 20px;
+  border: 1px solid #e6e6e6;
   padding: 44px 48px;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
 }
