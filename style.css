@@ -367,7 +367,8 @@ body {
   font-size: 0.85rem;
   font-weight: 400;
   color: var(--fg-muted);
-  margin-top: 2px !important;
+  line-height: 1.6;
+  margin-top: -3px !important;
 }
 
 @media (max-width: 800px) {
