@@ -341,10 +341,10 @@ body {
 
 .resume-item h3 {
   margin: 0;
-  font-size: 1.1rem;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  line-height: 1.4;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.8;
 }
 
 .project-link {
