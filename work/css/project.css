@@ -1,4 +1,8 @@
 /* Case study pages, restyled to match the home page (gray and black, Gloock + Inter) */
+body.project-page {
+  background: #ffffff;
+}
+
 .project-top {
   max-width: var(--max-width);
   margin: 0 auto;
@@ -84,6 +88,7 @@
   height: auto;
   border-radius: 12px;
   background: #ffffff;
+  border: 1px solid #e6e6e6;
   margin: 0 0 32px;
 }
 
