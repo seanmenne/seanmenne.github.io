@@ -364,7 +364,7 @@ body {
 }
 
 .resume-meta {
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   font-weight: 400;
   color: var(--fg-muted);
   margin-top: 2px !important;
