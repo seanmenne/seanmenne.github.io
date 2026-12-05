@@ -1,9 +1,10 @@
 :root {
-  --bg: #1b1b1b;
-  --bg-deep: #000000;
-  --surface: #f4f4f4;
-  --fg: #ededed;
-  --fg-muted: #a3a3a3;
+  --bg: #dcdcdc;
+  --fg: #000000;
+  --fg-muted: rgba(0, 0, 0, 0.62);
+  --surface: #ffffff;
+  --button: #000000;
+  --button-hover: #333333;
   --max-width: 1100px;
   --display-font: 'Gloock', Georgia, 'Times New Roman', serif;
 }
@@ -125,7 +126,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--bg);
+  background: var(--button);
   color: #fff;
   font-weight: 700;
   padding: 11px 22px;
@@ -137,14 +138,14 @@ body {
 }
 
 .download-btn:hover {
-  background: var(--bg-deep);
+  background: var(--button-hover);
 }
 
 .section-title {
   font-family: var(--display-font);
   font-weight: 400;
   font-size: 1.5rem;
-  color: var(--bg);
+  color: var(--fg);
   letter-spacing: 0;
   margin: 40px 0 16px;
 }
@@ -250,7 +251,7 @@ body {
   height: 200px;
   object-fit: cover;
   display: block;
-  background: #dcdcdc;
+  background: #ececec;
 }
 
 .project-card h3 {
