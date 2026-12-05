@@ -1,0 +1,134 @@
+/* Case study pages, restyled to match the home page (gray and black, Gloock + Inter) */
+body.project-page {
+  background: #ffffff;
+}
+
+.project-top {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 40px 32px 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 48px;
+  padding: 10px 0;
+  color: var(--fg);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-hero {
+  padding: 6vh 0 8vh;
+}
+
+.project-company {
+  margin: 0 0 16px;
+  font-size: 0.95rem;
+  color: var(--fg-muted);
+}
+
+.project-title {
+  font-family: var(--display-font);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.project-body {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 32px 6vh;
+  text-align: left;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* Flatten the old Bootstrap grid into one centered column */
+.project-body .container,
+.project-body .row,
+.project-body [class*="col-"] {
+  display: block;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  float: none;
+}
+
+.project-body h1,
+.project-body h2,
+.project-body h3 {
+  font-weight: 500;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin: 56px 0 12px;
+}
+
+.project-body p {
+  margin: 0 0 1.1em;
+}
+
+.project-body ul,
+.project-body ol {
+  margin: 0 0 1.1em;
+  padding-left: 1.2em;
+}
+
+.project-body li {
+  margin-bottom: 6px;
+}
+
+.project-body a {
+  color: inherit;
+}
+
+.project-body .caption {
+  margin: 40px 0 10px;
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+
+.project-body img,
+.project-body video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  margin: 0 0 32px;
+}
+
+.project-body .productimage {
+  margin: 0;
+}
+
+/* Text lines up with the page title on the left; screenshots use the full width */
+.project-body h1,
+.project-body h2,
+.project-body h3,
+.project-body p,
+.project-body ul,
+.project-body ol {
+  max-width: 720px;
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .project-top {
+    padding: 24px 20px 0;
+  }
+  .project-body {
+    padding: 0 20px 4vh;
+  }
+}
