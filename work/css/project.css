@@ -1,6 +1,8 @@
 /* Case study pages, restyled to match the home page (gray and black, Gloock + Inter) */
 body.project-page {
   background: #ffffff;
+  height: auto;
+  min-height: 100%;
 }
 
 .project-top {
@@ -9,10 +11,29 @@ body.project-page {
   padding: 40px 32px 0;
 }
 
+.back-bar + .project-top {
+  padding-top: 0;
+}
+
+.back-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin-top: 36px;
+  background: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.back-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
 .back-link {
   display: inline-block;
-  margin-top: 48px;
-  padding: 10px 0;
+  padding: 12px 0;
   color: var(--fg);
   font-size: 0.95rem;
   font-weight: 500;
@@ -125,6 +146,9 @@ body.project-page {
 }
 
 @media (max-width: 640px) {
+  .back-inner {
+    padding: 0 20px;
+  }
   .project-top {
     padding: 24px 20px 0;
   }
