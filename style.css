@@ -283,3 +283,112 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Home page resume (modeled on the Suhama template's CV rows) */
+.resume {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 8vh 32px 14vh;
+  font-family: 'Crimson Pro', 'Minion Pro', Georgia, serif;
+  color: var(--fg);
+}
+
+.resume-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) minmax(0, 5fr);
+  gap: 24px;
+  padding: 56px 0;
+}
+
+.resume-rule {
+  display: block;
+  height: 1px;
+  margin-top: 0.8em;
+  background: var(--fg);
+  max-width: 120px;
+}
+
+.resume-label {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.8;
+}
+
+.resume-body {
+  font-size: 1.4rem;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+}
+
+.resume-body > p {
+  margin: 0 0 1em;
+}
+
+.resume-body > p:last-child {
+  margin-bottom: 0;
+}
+
+.resume-download {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.resume-download:hover {
+  text-decoration-thickness: 2px;
+}
+
+.resume-item + .resume-item {
+  margin-top: 40px;
+}
+
+.resume-item h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.resume-item p {
+  margin: 0;
+}
+
+.resume-meta {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--fg-muted);
+  margin-top: 2px !important;
+}
+
+.resume-item ul {
+  margin: 12px 0 0;
+  padding-left: 1.1em;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.resume-item li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 800px) {
+  .resume-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+    padding: 40px 0;
+  }
+  .resume-body {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .resume {
+    padding: 4vh 20px 10vh;
+  }
+  .resume-body {
+    font-size: 1.2rem;
+  }
+}
