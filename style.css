@@ -1,5 +1,5 @@
 :root {
-  --bg: #dcdcdc;
+  --bg: #ffffff;
   --fg: #000000;
   --fg-muted: rgba(0, 0, 0, 0.62);
   --surface: #ffffff;
@@ -57,7 +57,7 @@ body {
 }
 
 .links a {
-  color: var(--fg-muted);
+  color: var(--fg);
   text-decoration: none;
   font-size: 0.95rem;
   font-weight: 400;
@@ -122,6 +122,7 @@ body {
   background: var(--surface);
   color: #1a1a1a;
   border-radius: 20px;
+  border: 1px solid #e6e6e6;
   padding: 44px 48px;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
 }
@@ -340,10 +341,10 @@ body {
 
 .resume-item h3 {
   margin: 0;
-  font-size: 1.25rem;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  line-height: 1.4;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.8;
 }
 
 .project-link {
@@ -363,10 +364,11 @@ body {
 }
 
 .resume-meta {
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   font-weight: 400;
   color: var(--fg-muted);
-  margin-top: 2px !important;
+  line-height: 1.6;
+  margin-top: -3px !important;
 }
 
 @media (max-width: 800px) {
