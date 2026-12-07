@@ -359,6 +359,17 @@ body {
   text-decoration-thickness: 1px;
 }
 
+.company-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.company-link:hover,
+.company-link:focus-visible {
+  color: var(--hover, inherit);
+}
+
 .resume-item p {
   margin: 0;
 }
